@@ -1,0 +1,5 @@
+{
+  "name": "AI Carousel Creator",
+  "description": "An application that uses AI to automatically generate a summary carousel from article text, complete with a custom cover image and a catchy title.",
+  "requestFramePermissions": []
+}
